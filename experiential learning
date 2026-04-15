@@ -1,0 +1,82 @@
+<html>
+<head>
+    <title>Grand Plaza Hotel | Luxury Stay</title>
+</head>
+
+<body>
+
+<h1 align="center">Grand Plaza Hotel</h1>
+
+
+<div>
+    <h2>Standard Room</h2>
+    <img src="https://via.placeholder.com/800x400" alt="Standard Room">
+    <p>A cozy room perfect for solo travelers or couples.</p>
+    <ul>
+        <li>Free Wi-Fi</li>
+        <li>Air Conditioning</li>
+        <li>Smart TV</li>
+    </ul>
+    <p>₹2000 per night</p>
+</div>
+
+<hr>
+
+
+<div>
+    <h2>Deluxe Room</h2>
+    <img src="https://via.placeholder.com/800x400" alt="Deluxe Room">
+    <p>Spacious room with modern decor and premium comforts.</p>
+    <ul>
+        <li>Free Wi-Fi & AC</li>
+        <li>Mini Bar</li>
+        <li>City View</li>
+    </ul>
+    <p>₹3000 per night</p>
+</div>
+
+<hr>
+
+
+<div>
+    <h2>Suite Room</h2>
+    <img src="https://via.placeholder.com/800x400" alt="Suite Room">
+    <p>Experience true luxury with our premium suite.</p>
+    <ul>
+        <li>Luxury King Bed</li>
+        <li>24/7 Room Service</li>
+        <li>Private Balcony</li>
+    </ul>
+    <p>₹5000 per night</p>
+</div>
+
+<hr>
+
+
+<h2>Book Your Stay</h2>
+
+<form>
+    Full Name:<br>
+    <input type="text" required><br><br>
+
+    Email Address:<br>
+    <input type="email" required><br><br>
+
+    Select Room Type:<br>
+    <select required>
+        <option>Standard - ₹2000</option>
+        <option>Deluxe - ₹3000</option>
+        <option>Suite - ₹5000</option>
+    </select><br><br>
+
+    Check-in Date:<br>
+    <input type="date" required><br><br>
+
+    Check-out Date:<br>
+    <input type="date" required><br><br>
+
+    <input type="submit" value="Confirm Booking">
+</form>
+
+</body>
+</html>
